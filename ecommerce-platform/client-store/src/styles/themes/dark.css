@@ -1,0 +1,512 @@
+/* ==========================================================================
+   DARK THEME
+   Version: 3.0.0
+   Last Updated: 2024
+   Author: Enterprise Development Team
+   ========================================================================== */
+
+.theme-dark {
+  /* ------------------------------------------------------------------------
+     COLOR SYSTEM - PRIMARY PALETTE (ADJUSTED FOR DARK MODE)
+     ------------------------------------------------------------------------ */
+  
+  --primary-50: #1a2a4a;
+  --primary-100: #1e3a6a;
+  --primary-200: #2a4a8a;
+  --primary-300: #3a5aaa;
+  --primary-400: #4a6aca;
+  --primary-500: #5a7aff;
+  --primary-600: #6a8aff;
+  --primary-700: #7a9aff;
+  --primary-800: #8aaaff;
+  --primary-900: #9abaff;
+  --primary-950: #aacaff;
+
+  /* Secondary Gray (ADJUSTED FOR DARK MODE) */
+  --secondary-50: #1e1e1e;
+  --secondary-100: #2a2a2a;
+  --secondary-200: #363636;
+  --secondary-300: #424242;
+  --secondary-400: #4e4e4e;
+  --secondary-500: #5a5a5a;
+  --secondary-600: #7a7a7a;
+  --secondary-700: #9a9a9a;
+  --secondary-800: #bababa;
+  --secondary-900: #dadada;
+  --secondary-950: #fafafa;
+
+  /* Success Green (ADJUSTED FOR DARK MODE) */
+  --success-50: #1a2a1a;
+  --success-100: #2a3a2a;
+  --success-200: #3a4a3a;
+  --success-300: #4a5a4a;
+  --success-400: #5a6a5a;
+  --success-500: #6a7a6a;
+  --success-600: #7a8a7a;
+  --success-700: #8a9a8a;
+  --success-800: #9aaa9a;
+  --success-900: #aabaaa;
+  --success-950: #bacaba;
+
+  /* Danger Red (ADJUSTED FOR DARK MODE) */
+  --danger-50: #2a1a1a;
+  --danger-100: #3a2a2a;
+  --danger-200: #4a3a3a;
+  --danger-300: #5a4a4a;
+  --danger-400: #6a5a5a;
+  --danger-500: #7a6a6a;
+  --danger-600: #8a7a7a;
+  --danger-700: #9a8a8a;
+  --danger-800: #aa9a9a;
+  --danger-900: #baaaaa;
+  --danger-950: #cababa;
+
+  /* Warning Orange (ADJUSTED FOR DARK MODE) */
+  --warning-50: #2a1a0a;
+  --warning-100: #3a2a1a;
+  --warning-200: #4a3a2a;
+  --warning-300: #5a4a3a;
+  --warning-400: #6a5a4a;
+  --warning-500: #7a6a5a;
+  --warning-600: #8a7a6a;
+  --warning-700: #9a8a7a;
+  --warning-800: #aa9a8a;
+  --warning-900: #baaa9a;
+  --warning-950: #cabaaa;
+
+  /* Info Blue (ADJUSTED FOR DARK MODE) */
+  --info-50: #0a1a2a;
+  --info-100: #1a2a3a;
+  --info-200: #2a3a4a;
+  --info-300: #3a4a5a;
+  --info-400: #4a5a6a;
+  --info-500: #5a6a7a;
+  --info-600: #6a7a8a;
+  --info-700: #7a8a9a;
+  --info-800: #8a9aaa;
+  --info-900: #9aaaba;
+  --info-950: #aabaca;
+
+  /* Purple (ADJUSTED FOR DARK MODE) */
+  --purple-50: #1a0a2a;
+  --purple-100: #2a1a3a;
+  --purple-200: #3a2a4a;
+  --purple-300: #4a3a5a;
+  --purple-400: #5a4a6a;
+  --purple-500: #6a5a7a;
+  --purple-600: #7a6a8a;
+  --purple-700: #8a7a9a;
+  --purple-800: #9a8aaa;
+  --purple-900: #aa9aba;
+  --purple-950: #baaaca;
+
+  /* Pink (ADJUSTED FOR DARK MODE) */
+  --pink-50: #2a0a1a;
+  --pink-100: #3a1a2a;
+  --pink-200: #4a2a3a;
+  --pink-300: #5a3a4a;
+  --pink-400: #6a4a5a;
+  --pink-500: #7a5a6a;
+  --pink-600: #8a6a7a;
+  --pink-700: #9a7a8a;
+  --pink-800: #aa8a9a;
+  --pink-900: #ba9aaa;
+  --pink-950: #caaaba;
+
+  /* Indigo (ADJUSTED FOR DARK MODE) */
+  --indigo-50: #0a0a2a;
+  --indigo-100: #1a1a3a;
+  --indigo-200: #2a2a4a;
+  --indigo-300: #3a3a5a;
+  --indigo-400: #4a4a6a;
+  --indigo-500: #5a5a7a;
+  --indigo-600: #6a6a8a;
+  --indigo-700: #7a7a9a;
+  --indigo-800: #8a8aaa;
+  --indigo-900: #9a9aba;
+  --indigo-950: #aaaaca;
+
+  /* Teal (ADJUSTED FOR DARK MODE) */
+  --teal-50: #0a1a1a;
+  --teal-100: #1a2a2a;
+  --teal-200: #2a3a3a;
+  --teal-300: #3a4a4a;
+  --teal-400: #4a5a5a;
+  --teal-500: #5a6a6a;
+  --teal-600: #6a7a7a;
+  --teal-700: #7a8a8a;
+  --teal-800: #8a9a9a;
+  --teal-900: #9aaaaa;
+  --teal-950: #aababa;
+
+  /* Cyan (ADJUSTED FOR DARK MODE) */
+  --cyan-50: #0a1a1a;
+  --cyan-100: #1a2a2a;
+  --cyan-200: #2a3a3a;
+  --cyan-300: #3a4a4a;
+  --cyan-400: #4a5a5a;
+  --cyan-500: #5a6a6a;
+  --cyan-600: #6a7a7a;
+  --cyan-700: #7a8a8a;
+  --cyan-800: #8a9a9a;
+  --cyan-900: #9aaaaa;
+  --cyan-950: #aababa;
+
+  /* Gray Scale (ADJUSTED FOR DARK MODE) */
+  --gray-50: #1a1a1a;
+  --gray-100: #2a2a2a;
+  --gray-200: #3a3a3a;
+  --gray-300: #4a4a4a;
+  --gray-400: #5a5a5a;
+  --gray-500: #6a6a6a;
+  --gray-600: #7a7a7a;
+  --gray-700: #8a8a8a;
+  --gray-800: #9a9a9a;
+  --gray-900: #aaaaaa;
+  --gray-950: #bababa;
+
+  /* Neutral Colors */
+  --white: #1a1a1a;
+  --black: #ffffff;
+  --transparent: transparent;
+
+  /* ------------------------------------------------------------------------
+     SEMANTIC COLORS
+     ------------------------------------------------------------------------ */
+
+  /* Brand Colors */
+  --color-primary: var(--primary-500);
+  --color-primary-light: var(--primary-300);
+  --color-primary-dark: var(--primary-700);
+  --color-primary-hover: var(--primary-400);
+  --color-primary-active: var(--primary-600);
+  --color-primary-soft: var(--primary-900);
+
+  /* Text Colors */
+  --color-text-primary: var(--gray-900);
+  --color-text-secondary: var(--gray-700);
+  --color-text-tertiary: var(--gray-500);
+  --color-text-disabled: var(--gray-400);
+  --color-text-inverse: var(--black);
+  --color-text-link: var(--primary-400);
+  --color-text-link-hover: var(--primary-300);
+  --color-text-success: var(--success-700);
+  --color-text-warning: var(--warning-700);
+  --color-text-danger: var(--danger-700);
+  --color-text-info: var(--info-700);
+
+  /* Background Colors */
+  --color-bg-primary: var(--gray-50);
+  --color-bg-secondary: var(--gray-100);
+  --color-bg-tertiary: var(--gray-200);
+  --color-bg-inverse: var(--white);
+  --color-bg-overlay: rgba(0, 0, 0, 0.8);
+  --color-bg-success: var(--success-900);
+  --color-bg-warning: var(--warning-900);
+  --color-bg-danger: var(--danger-900);
+  --color-bg-info: var(--info-900);
+  --color-bg-code: var(--gray-100);
+
+  /* Border Colors */
+  --color-border: var(--gray-300);
+  --color-border-light: var(--gray-200);
+  --color-border-dark: var(--gray-400);
+  --color-border-focus: var(--primary-400);
+  --color-border-success: var(--success-400);
+  --color-border-warning: var(--warning-400);
+  --color-border-danger: var(--danger-400);
+  --color-border-info: var(--info-400);
+
+  /* Status Colors */
+  --color-success: var(--success-400);
+  --color-success-light: var(--success-300);
+  --color-success-dark: var(--success-500);
+  --color-warning: var(--warning-400);
+  --color-warning-light: var(--warning-300);
+  --color-warning-dark: var(--warning-500);
+  --color-danger: var(--danger-400);
+  --color-danger-light: var(--danger-300);
+  --color-danger-dark: var(--danger-500);
+  --color-info: var(--info-400);
+  --color-info-light: var(--info-300);
+  --color-info-dark: var(--info-500);
+
+  /* ------------------------------------------------------------------------
+     SHADOWS
+     ------------------------------------------------------------------------ */
+
+  --shadow-xs: 0 0 0 1px rgba(255, 255, 255, 0.05);
+  --shadow-sm: 0 1px 2px 0 rgba(255, 255, 255, 0.05);
+  --shadow-base: 0 1px 3px 0 rgba(255, 255, 255, 0.1), 0 1px 2px 0 rgba(255, 255, 255, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(255, 255, 255, 0.1), 0 2px 4px -1px rgba(255, 255, 255, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(255, 255, 255, 0.1), 0 4px 6px -2px rgba(255, 255, 255, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(255, 255, 255, 0.1), 0 10px 10px -5px rgba(255, 255, 255, 0.04);
+  --shadow-2xl: 0 25px 50px -12px rgba(255, 255, 255, 0.25);
+  --shadow-inner: inset 0 2px 4px 0 rgba(255, 255, 255, 0.06);
+  --shadow-outline: 0 0 0 3px rgba(90, 122, 255, 0.5);
+  --shadow-none: none;
+
+  /* Colored Shadows */
+  --shadow-primary: 0 4px 14px 0 rgba(90, 122, 255, 0.4);
+  --shadow-success: 0 4px 14px 0 rgba(106, 122, 106, 0.4);
+  --shadow-warning: 0 4px 14px 0 rgba(122, 106, 90, 0.4);
+  --shadow-danger: 0 4px 14px 0 rgba(122, 106, 106, 0.4);
+  --shadow-info: 0 4px 14px 0 rgba(90, 106, 122, 0.4);
+
+  /* ------------------------------------------------------------------------
+     OVERLAYS
+     ------------------------------------------------------------------------ */
+
+  --overlay-light: rgba(255, 255, 255, 0.1);
+  --overlay-medium: rgba(255, 255, 255, 0.2);
+  --overlay-dark: rgba(255, 255, 255, 0.3);
+  --overlay-primary: rgba(90, 122, 255, 0.2);
+  --overlay-success: rgba(106, 122, 106, 0.2);
+  --overlay-warning: rgba(122, 106, 90, 0.2);
+  --overlay-danger: rgba(122, 106, 106, 0.2);
+  --overlay-info: rgba(90, 106, 122, 0.2);
+
+  /* ------------------------------------------------------------------------
+     GRADIENTS
+     ------------------------------------------------------------------------ */
+
+  --gradient-primary: linear-gradient(135deg, var(--primary-600), var(--primary-700));
+  --gradient-primary-light: linear-gradient(135deg, var(--primary-500), var(--primary-600));
+  --gradient-primary-dark: linear-gradient(135deg, var(--primary-700), var(--primary-800));
+  --gradient-success: linear-gradient(135deg, var(--success-600), var(--success-700));
+  --gradient-warning: linear-gradient(135deg, var(--warning-600), var(--warning-700));
+  --gradient-danger: linear-gradient(135deg, var(--danger-600), var(--danger-700));
+  --gradient-info: linear-gradient(135deg, var(--info-600), var(--info-700));
+  --gradient-gray: linear-gradient(135deg, var(--gray-200), var(--gray-300));
+  --gradient-dark: linear-gradient(135deg, var(--gray-800), var(--gray-900));
+
+  /* ------------------------------------------------------------------------
+     COMPONENT SPECIFIC
+     ------------------------------------------------------------------------ */
+
+  /* Buttons */
+  --button-primary-bg: var(--primary-600);
+  --button-primary-bg-hover: var(--primary-500);
+  --button-primary-bg-active: var(--primary-400);
+  --button-primary-bg-disabled: var(--gray-400);
+  --button-primary-color: var(--black);
+  --button-primary-color-hover: var(--black);
+  --button-primary-color-active: var(--black);
+  --button-primary-color-disabled: var(--gray-600);
+
+  --button-secondary-bg: var(--gray-300);
+  --button-secondary-bg-hover: var(--gray-200);
+  --button-secondary-bg-active: var(--gray-100);
+  --button-secondary-bg-disabled: var(--gray-400);
+  --button-secondary-color: var(--black);
+  --button-secondary-color-hover: var(--black);
+  --button-secondary-color-active: var(--black);
+  --button-secondary-color-disabled: var(--gray-600);
+
+  --button-outline-border: var(--gray-400);
+  --button-outline-border-hover: var(--gray-300);
+  --button-outline-border-active: var(--gray-200);
+  --button-outline-color: var(--gray-800);
+  --button-outline-color-hover: var(--gray-900);
+  --button-outline-color-active: var(--gray-950);
+
+  /* Cards */
+  --card-bg: var(--gray-100);
+  --card-border-color: var(--gray-200);
+  --card-shadow: var(--shadow-base);
+  --card-shadow-hover: var(--shadow-lg);
+
+  /* Forms */
+  --input-bg: var(--gray-100);
+  --input-bg-disabled: var(--gray-200);
+  --input-border-color: var(--gray-300);
+  --input-focus-border-color: var(--primary-400);
+  --input-focus-shadow: 0 0 0 3px rgba(90, 122, 255, 0.2);
+  --input-placeholder-color: var(--gray-600);
+  --input-color: var(--gray-900);
+
+  /* Modals */
+  --modal-bg: var(--gray-100);
+  --modal-overlay-bg: rgba(0, 0, 0, 0.8);
+  --modal-shadow: var(--shadow-2xl);
+
+  /* Dropdowns */
+  --dropdown-bg: var(--gray-100);
+  --dropdown-border-color: var(--gray-200);
+  --dropdown-shadow: var(--shadow-lg);
+  --dropdown-item-hover-bg: var(--gray-200);
+  --dropdown-item-active-bg: var(--primary-800);
+  --dropdown-item-active-color: var(--black);
+
+  /* Tooltips */
+  --tooltip-bg: var(--gray-800);
+  --tooltip-color: var(--black);
+
+  /* Tables */
+  --table-header-bg: var(--gray-200);
+  --table-stripe-bg: var(--gray-100);
+  --table-hover-bg: var(--gray-200);
+  --table-border-color: var(--gray-300);
+
+  /* Progress Bars */
+  --progress-bg: var(--gray-300);
+  --progress-fill-bg: var(--primary-500);
+
+  /* Badges */
+  --badge-primary-bg: var(--primary-800);
+  --badge-primary-color: var(--black);
+  --badge-success-bg: var(--success-800);
+  --badge-success-color: var(--black);
+  --badge-warning-bg: var(--warning-800);
+  --badge-warning-color: var(--black);
+  --badge-danger-bg: var(--danger-800);
+  --badge-danger-color: var(--black);
+  --badge-info-bg: var(--info-800);
+  --badge-info-color: var(--black);
+
+  /* Alerts */
+  --alert-success-bg: var(--success-900);
+  --alert-success-border: var(--success-600);
+  --alert-success-color: var(--success-200);
+  --alert-warning-bg: var(--warning-900);
+  --alert-warning-border: var(--warning-600);
+  --alert-warning-color: var(--warning-200);
+  --alert-danger-bg: var(--danger-900);
+  --alert-danger-border: var(--danger-600);
+  --alert-danger-color: var(--danger-200);
+  --alert-info-bg: var(--info-900);
+  --alert-info-border: var(--info-600);
+  --alert-info-color: var(--info-200);
+
+  /* Navigation */
+  --nav-bg: var(--gray-100);
+  --nav-border-color: var(--gray-200);
+  --nav-link-color: var(--gray-800);
+  --nav-link-hover-color: var(--primary-400);
+  --nav-link-active-color: var(--primary-400);
+
+  /* Footer */
+  --footer-bg: var(--gray-100);
+  --footer-color: var(--gray-700);
+  --footer-link-color: var(--gray-600);
+  --footer-link-hover-color: var(--gray-900);
+
+  /* Product Cards */
+  --product-card-bg: var(--gray-100);
+  --product-card-border: var(--gray-200);
+  --product-card-shadow: var(--shadow-base);
+  --product-card-shadow-hover: var(--shadow-xl);
+
+  /* Rating Stars */
+  --rating-star-color: #ffb400;
+  --rating-star-color-empty: var(--gray-400);
+
+  /* Skeleton Loading */
+  --skeleton-bg: var(--gray-200);
+  --skeleton-highlight: var(--gray-300);
+
+  /* Code Blocks */
+  --code-bg: var(--gray-200);
+  --code-color: var(--gray-800);
+  --code-border: var(--gray-300);
+
+  /* Selection */
+  --selection-bg: var(--primary-600);
+  --selection-color: var(--black);
+
+  /* Scrollbar */
+  --scrollbar-track: var(--gray-200);
+  --scrollbar-thumb: var(--gray-400);
+  --scrollbar-thumb-hover: var(--gray-500);
+
+  /* ------------------------------------------------------------------------
+     SOCIAL MEDIA COLORS (KEPT THE SAME)
+     ------------------------------------------------------------------------ */
+
+  --social-facebook: #1877f2;
+  --social-twitter: #1da1f2;
+  --social-instagram: #e4405f;
+  --social-linkedin: #0077b5;
+  --social-youtube: #ff0000;
+  --social-pinterest: #bd081c;
+  --social-snapchat: #fffc00;
+  --social-tiktok: #000000;
+  --social-whatsapp: #25d366;
+  --social-telegram: #0088cc;
+  --social-discord: #7289da;
+  --social-github: #333333;
+  --social-medium: #00ab6c;
+  --social-reddit: #ff4500;
+  --social-tumblr: #35465c;
+  --social-vimeo: #1ab7ea;
+  --social-flickr: #0063dc;
+  --social-dribbble: #ea4c89;
+  --social-behance: #1769ff;
+  --social-spotify: #1db954;
+
+  /* ------------------------------------------------------------------------
+     PAYMENT METHOD COLORS (KEPT THE SAME)
+     ------------------------------------------------------------------------ */
+
+  --payment-visa: #1a1f71;
+  --payment-mastercard: #eb001b;
+  --payment-amex: #006fcf;
+  --payment-discover: #ff6000;
+  --payment-paypal: #003087;
+  --payment-apple-pay: #000000;
+  --payment-google-pay: #4285f4;
+  --payment-amazon-pay: #ff9900;
+  --payment-stripe: #6772e5;
+  --payment-square: #28c101;
+  --payment-shopify: #96bf48;
+  --payment-klarna: #ffb3c7;
+  --payment-afterpay: #b2fce4;
+  --payment-affirm: #101010;
+
+  /* ------------------------------------------------------------------------
+     PRODUCT BADGES
+     ------------------------------------------------------------------------ */
+
+  --badge-new-bg: var(--primary-600);
+  --badge-new-color: var(--black);
+  --badge-sale-bg: var(--danger-600);
+  --badge-sale-color: var(--black);
+  --badge-hot-bg: var(--warning-600);
+  --badge-hot-color: var(--black);
+  --badge-trending-bg: var(--info-600);
+  --badge-trending-color: var(--black);
+  --badge-limited-bg: var(--purple-600);
+  --badge-limited-color: var(--black);
+  --badge-exclusive-bg: #ffd700;
+  --badge-exclusive-color: var(--black);
+
+  /* ------------------------------------------------------------------------
+     FOCUS RING
+     ------------------------------------------------------------------------ */
+
+  --focus-ring-color: rgba(90, 122, 255, 0.5);
+  --focus-ring: 0 0 0 3px var(--focus-ring-color);
+
+  /* ------------------------------------------------------------------------
+     BACKDROP FILTERS (KEPT THE SAME)
+     ------------------------------------------------------------------------ */
+
+  --backdrop-blur-sm: blur(4px);
+  --backdrop-blur-md: blur(8px);
+  --backdrop-blur-lg: blur(12px);
+  --backdrop-blur-xl: blur(16px);
+
+  /* ------------------------------------------------------------------------
+     Z-INDEX (KEPT THE SAME)
+     ------------------------------------------------------------------------ */
+
+  --z-index-dropdown: 1000;
+  --z-index-sticky: 1020;
+  --z-index-fixed: 1030;
+  --z-index-modal-backdrop: 1040;
+  --z-index-modal: 1050;
+  --z-index-popover: 1060;
+  --z-index-tooltip: 1070;
+  --z-index-toast: 1080;
+  --z-index-loading: 1090;
+}

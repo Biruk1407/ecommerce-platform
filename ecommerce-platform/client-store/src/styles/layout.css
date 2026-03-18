@@ -1,0 +1,14 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background: var(--primary-color);
+  color: white;
+}
+
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: var(--secondary-color);
+  color: white;
+}
